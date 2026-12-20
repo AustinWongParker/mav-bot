@@ -1,0 +1,9 @@
+# Secrets: never commit the bot token
+.env
+.env.*
+!.env.example
+
+# Local environment and caches
+.venv/
+__pycache__/
+.DS_Store

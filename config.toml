@@ -1,0 +1,17 @@
+# Role menu settings. After editing this file, run /rolemenu refresh in
+# Discord (or restart the bot) so the changes take effect.
+
+# The message the bot posts
+title = "Get the WoWForever role"
+description = "To view the WoW Forever channels, React with 🤠 below to get the WoWForever role."
+color = "#5865F2"   # stripe down the side of the message
+
+# One [[roles]] block per emoji. To add more roles later, copy a block.
+#   emoji: a normal emoji, or a custom server emoji written as <:name:112233445566778899>
+#          (type \:name: in Discord and send it to see this form)
+#   role:  the role's exact name, or its ID. Create the role in Discord first.
+#   label: optional text shown next to the role in the menu
+
+[[roles]]
+emoji = "🤠"
+role = "WoWForever"
